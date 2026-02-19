@@ -1,0 +1,6 @@
+framework module Pods_OCC {
+  umbrella header "Pods-OCC-umbrella.h"
+
+  export *
+  module * { export * }
+}
